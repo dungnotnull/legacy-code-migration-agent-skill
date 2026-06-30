@@ -1,0 +1,5 @@
+# Core pipeline is standard-library only; nothing required to run.
+# Optional extras for richer HTML domain crawling:
+
+# crawl4ai>=0.3.0   # optional: HTML extraction from authoritative domain sources
+# pytest>=7.0       # optional: run the test suites in ../tests
